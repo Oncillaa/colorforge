@@ -1,4 +1,4 @@
-![ColorForge: local image palette workshop](docs/banner.svg)
+![ColorForge — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
 
 **[Open the app online →](https://oncillaa.github.io/apps/colorforge/)** · [Downloads](https://github.com/Oncillaa/colorforge/releases) · [All 15 portable tools](https://github.com/Oncillaa/oncilla-offline-studio/releases/tag/v1.1.0)
 

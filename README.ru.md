@@ -1,4 +1,4 @@
-![ColorForge: локальная мастерская цвета](docs/banner.svg)
+![ColorForge — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
 
 **[Открыть приложение онлайн →](https://oncillaa.github.io/apps/colorforge/)** · [Скачать](https://github.com/Oncillaa/colorforge/releases) · [Все 15 без установки](https://github.com/Oncillaa/oncilla-offline-studio/releases/tag/v1.1.0)
 
