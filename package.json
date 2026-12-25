@@ -1,0 +1,17 @@
+{
+  "name": "colorforge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "On-device image palette extraction, text contrast and grouped CSS tokens",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node --check server.mjs && node --check src/app.mjs && node --check src/raster.mjs && node --check src/color.mjs && node --check src/demo.mjs && node --check src/strings.mjs && node --check tools/build-portable.mjs",
+    "portable": "node tools/build-portable.mjs"
+  }
+}

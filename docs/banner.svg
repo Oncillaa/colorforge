@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="286" viewBox="0 0 1200 286" role="img" aria-labelledby="t d">
+<title id="t">ColorForge</title><desc id="d">A local image palette workshop. A warm moon and blue mountain slopes resolve into six material swatches.</desc>
+<defs><clipPath id="window"><rect x="712" y="34" width="444" height="185" rx="3"/></clipPath></defs>
+<rect width="1200" height="286" fill="#121a1c"/><path d="M37 37h34" stroke="#bfd3c9" stroke-width="3"/><g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12" letter-spacing="2"><text x="84" y="41" fill="#b8ceca">ONCILLA / VISUAL TOOLS</text><text x="38" y="244" fill="#a6b8b4">OPAQUE sRGB  ·  OKLAB  ·  CSS TOKENS</text></g>
+<text x="34" y="142" font-family="system-ui,Segoe UI,sans-serif" font-weight="680" font-size="87" letter-spacing="-6" fill="#e7edeb">ColorForge<tspan fill="#aac1b9">.</tspan></text><text x="39" y="185" font-family="system-ui,Segoe UI,sans-serif" font-size="24" fill="#b7c8c6">Turn local images into working color palettes.</text>
+<g clip-path="url(#window)"><rect x="712" y="34" width="444" height="185" fill="#849bad"/><circle cx="1029" cy="86" r="32" fill="#eabe8b"/>
+<path d="m696 142 83-48 21 15 50-40 29 28 64-47 60 49 34-19 65 34 71-45v102H696z" fill="#aab9c5"/>
+<path d="m680 154 99-60 2 17 20 2-23 23 72-67 3 19 18-1-36 37 108-74 5 18-51 49 98-30 43 2 60 39 85-30v98H680z" fill="#5a738a"/>
+<path d="m690 173 72-24 53 5 81-34 70 17 56-23 54 11 95-21v105H690z" fill="#41596b"/>
+<path d="m696 197 103-12 73-25 64 7 76-25 49 9 104-31v100H696z" fill="#293d48"/>
+<path d="m695 227 89-29 69 1 98-22 72 3 91-25 52 6v69H695z" fill="#1a2b36"/>
+<path d="m886 225 33-24 35-12 12-10-2-8 9-8h5l-7 12 4 7-14 14-29 15-24 18z" fill="#9a8368"/>
+<path d="m957 160 19-4 9 4v9l-28 3z" fill="#c19a71"/><path d="m953 161 7-8 19-2 9 8-12-2z" fill="#24333b"/><path d="M973 153v-17m-3 3h7" fill="none" stroke="#25343c" stroke-width="1.5"/></g>
+<g><path fill="#7c94aa" d="M712 228h72v24h-72z"/><path fill="#1a2b36" d="M786 228h72v24h-72z"/><path fill="#334a57" d="M860 228h72v24h-72z"/><path fill="#5c7586" d="M934 228h72v24h-72z"/><path fill="#b1bfc6" d="M1008 228h72v24h-72z"/><path fill="#eabe8b" d="M1082 228h74v24h-74z"/></g>
+<rect x=".75" y=".75" width="1198.5" height="284.5" stroke="#415052" stroke-width="1.5" fill="none"/></svg>
