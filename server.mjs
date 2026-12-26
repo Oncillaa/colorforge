@@ -9,6 +9,8 @@ const assets = new Map([
   ["src/demo.mjs", "application/javascript"],
   ["src/strings.mjs", "application/javascript"],
   ["src/style.css", "text/css"],
+  ["assets/rainline-hero.jpg", "image/jpeg"],
+  ["assets/rainline-loop.webp", "image/webp"],
   ["docs/mark.svg", "image/svg+xml"],
 ]);
 const raw = process.env.PORT ?? "4174",
